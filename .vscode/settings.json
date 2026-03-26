@@ -1,0 +1,13 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "d:\\Download C\\Libary1.0\\commons-collections4-4.5.0.jar",
+        "d:\\Download C\\Libary1.0\\commons-compress-1.28.0.jar",
+        "d:\\Download C\\Libary1.0\\commons-io-2.21.0.jar",
+        "d:\\Download C\\Libary1.0\\log4j-api-2.25.3.jar",
+        "d:\\Download C\\Libary1.0\\poi-5.2.3.jar",
+        "d:\\Download C\\Libary1.0\\poi-ooxml-5.2.3.jar",
+        "d:\\Download C\\Libary1.0\\poi-ooxml-full-5.2.3.jar",
+        "d:\\Download C\\Libary1.0\\xmlbeans-5.3.0.jar"
+    ]
+}
